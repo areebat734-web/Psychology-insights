@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Problems</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f9f9f9;
+      color: #333;
+    }
+
+    h1 {
+      text-align: center;
+      color: #222;
+      font-size: 40px;
+      margin-top: 40px;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.15);
+    }
+
+    .parent {
+      display: flex;
+      justify-content: center;
+      align-items: stretch; 
+      margin: 60px auto;
+      width: 90%;
+      max-width: 1200px;
+      gap: 30px;
+    }
+
+    .ct1, .ct2 {
+      flex: 1;
+      min-width: 350px;
+      border-radius: 15px;
+      box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+      overflow: hidden;
+    }
+
+    .ct1 img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+
+    .ct1 img:hover {
+      transform: scale(1.03);
+    }
+
+    .ct2 {
+      background: #fff;
+      padding: 30px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .ct2 h2 {
+      text-align: center;
+      font-size: 26px;
+      margin-bottom: 20px;
+      color: #444;
+    }
+
+    .ct2 ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .ct2 ul li {
+      font-size: 18px;
+      padding: 10px 15px;
+      margin: 8px 0;
+      border-radius: 8px;
+      transition: 0.3s;
+      background: #f2f2f2;
+      cursor: pointer;
+    }
+
+    .ct2 ul li:hover {
+      background: #0077ff;
+      color: #fff;
+      transform: translateX(8px);
+    }
+
+    @media(max-width: 900px) {
+      h1 {
+        font-size: 32px;
+      }
+      .parent {
+        flex-direction: column;
+      }
+      .ct1, .ct2 {
+        height: auto; 
+      }
+    }
+
+   /* p{
+        font-size: 20px;
+        margin-left: 120px;
+        margin-right: 250px;
+        margin-top: 100px;
+        font-family: Arial, Helvetica, sans-serif;
+    }*/
+    p {
+        font-size: 20px;
+        margin: 80px 100px;  
+        line-height: 1.8;
+        text-align: justify;
+        font-family: Arial, Helvetica, sans-serif;
+        color: #333;
+    }
+
+    p b {
+        color: #0077cc;
+    }
+    
+    ul.quotes {
+       margin: 20px 120px;
+       font-size: 18px;
+       font-style: italic;
+       color: rgb(210, 75, 75);
+       line-height: 0.7;
+       list-style-type: disc; 
+    }
+
+    ul.quotes li {
+       margin: 6px 0;
+    }
+
+     h4 {
+       margin: 25px 90px 10px;
+       color: black;
+       font-size: 28px;
+       text-shadow: 1px 1px 3px rgba(0,0,0,0.15);
+    }
+
+     ul.solutions {
+       margin: 20px 120px;
+       font-size: 18px;
+       font-style: normal;
+       color: #228844;
+       line-height: 1.6;
+       list-style-type: square; 
+    }
+
+     ul.solutions li {
+        margin: 6px 0;
+    }
+
+    ul.busy{
+       margin: 20px 120px;
+       font-size: 18px;
+       font-style: normal;
+       color: rgb(210, 75, 75);
+       line-height: 1.6;
+       list-style-type: square; 
+    }
+
+     ul.busy.li{
+        margin: 6px 0;
+     }
+
+h2 {
+    margin: 20px 0 10px 90px; /* less bottom space */
+    color: #222;
+    font-size: 36px;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.2);
+}
+
+
+.ct2 ul li {
+  font-size: 18px;
+  padding: 10px 15px;
+  margin: 8px 0;
+}
+
+  </style>
+</head>
+<body>
+
+  <h1>11 Most Common Student Problems <br> & Easiest Ways To Deal With Them</h1>
+
+  <div class="parent">
+    <div class="ct1">
+      <img src="https://images.pexels.com/photos/159866/books-book-pages-read-literature-159866.jpeg" alt="Books and Study">
+    </div>
+    <div class="ct2">
+      <h2>Table of Contents</h2>
+      <ul>
+        <li>1. Low Motivation</li>
+        <li>2. Busy schedule</li>
+        <li>3. Lack of Focous</li>
+        <li>4. Career Confusion</li>
+        <li>5. Family Pressure</li>
+        <li>6. Financial Problems</li>
+        <li>7. Depression</li>
+        <li>8. Lack of Sleep</li>
+        <li>9. Low Confidence</li>
+        <li>10. Health Issues</li>
+        <li>11. Distractions</li>
+      </ul>
+    </div>
+  </div>
+           <p>Student life in Pakistan is full of ups and downs. From  <b>school</b> days with morning assemblies
+             and strict teachers, to <b>college</b> with endless assignments and test sessions, and then finally <b>university</b> with
+              projects and presentations — every
+             stage comes with its own <b>struggles</b>. <br>
+
+             Many students find it hard to manage <b>time</b>, deal with <b>exam stress</b>, or handle
+             the pressure of expectations from <b>family</b> and society. Some face <b>financial challenges</b>, while 
+             others get stressed over <b>grades, competition,</b> or even adjusting to <b>hostel life.</b> Problems
+             like <b>poor internet, electricity issues,</b> and lack of proper <b>guidance</b> also make things harder. <br>
+
+             In short, being a <b>student</b> is not just about <b>studying</b> — it’s about
+             learning how to balance <b>studies, personal life,</b> and <b>future plans.</b> Here are <b> 11 common problems</b>
+              faced by students in Pakistan, along with <b>simple solutions</b> to overcome them.</p>
+  
+           <h2 id="low-motivation">1. Low Motivation</h2>
+                <ul class="quotes">
+                 <li>“I study a lot, but my marks are still not good.”</li> <br>
+                 <li>“My parents don’t see how much I try, they only see my grades.”</li> <br>
+                 <li>“It feels like whatever I do, it is never enough.” </li> <br>
+                 <li>“When others get praise and I don’t, it really hurts.”</li> <br>
+                 <li>“I’m starting to lose trust in myself.”</li> <br>
+                 <li>“Each bad result makes me want to give up.”</li>
+                 </ul> 
+
+             <h4>Solutions</h4>
+                <ul class="solutions">
+                 <li>“Your marks are low? Don’t blame yourself fully. Sometimes the method 
+                      is wrong, not you. Try changing the way you study instead of just studying longer.”</li>
+                 <li>“Parents may not see your effort, but that doesn’t mean it’s useless.
+                      Hard work never goes wasted, it will show up one day.”</li>
+                 <li>“Feeling like nothing is enough? Remember, even small progress 
+                      is still progress. You’re moving, even if it’s slow.”</li>
+                 <li>“When others get praise and you don’t, don’t think you’re failing.
+                      Your time will also come, just keep building yourself quietly.”</li>
+                 <li>“Losing trust in yourself? Mistakes don’t mean you’re weak, they mean
+                      you’re learning. Every failure is just practice for success.”</li>
+                 <li>“Bad results are not the end. They’re just a sign you need a new way. 
+                      The next try can change everything.”</li>
+                </ul>
+          
+             <h2 id="busy-schedule">2. Busy Schedule</h2>
+                <ul class="busy">
+                 <li>“I spend almost the whole day in school or college, and by the time I’m back, I’m already exhausted.”</li>
+                 <li>“Then I have to rush to academy, so I don’t even get a proper break to breathe.”</li>
+                 <li>“When I finally reach home, there’s still homework waiting for me.”</li>
+                 <li>“Because of all this, I hardly get time for self-study, even though I know it’s important.”</li>
+                 <li>“The day just flies by, and still my syllabus feels incomplete. That really stresses me out.”</li>
+                 <li>“On top of that, I sleep late, wake up tired, and the same cycle starts again.”</li>
+                </ul>
+             <h4>Solutions</h4>
+                <ul class="solutions">
+                 <li>“Instead of waiting for long free hours, break your study into short sessions — it will be easier to handle.”</li>
+                 <li>“After academy, give yourself a short break so your mind is fresh before starting homework.”</li>
+                 <li>“Do your homework with full focus and set a timer, that way you’ll finish it faster.”</li>
+                 <li>“Even one focused hour of self-study daily can make a big difference in your learning.”</li>
+                 <li>“Divide your syllabus into small daily targets instead of stressing over the whole thing at once.”</li>
+                 <li>“Protect your sleep — reducing phone time at night will give your brain the rest it needs.”</li>
+                </ul>
+           
+              <h2 id="lack-of-focus">3. Lack of Focus</h2>
+               <ul class="busy">
+                <li>“I sit in class, but most of the time my mind just drifts away and I can’t focus.”</li>
+                <li>“Even when I try to study at home, I feel bored and distracted.”</li>
+                <li>“I know I should do my homework, but it feels like a chore I don’t want to touch.”</li>
+                <li>“Lectures and assignments feel repetitive, and I struggle to stay motivated.”</li>
+                <li>“Even with exams coming, I can’t force myself to revise properly.”</li>
+                <li>“I see others studying seriously, and it makes me feel guilty, but I still can’t focus.”</li>
+               </ul> 
+            <h4>Solutions</h4>
+               <ul class="solutions">
+                <li>“Try to make your study sessions short and focused — even 25–30 minutes can help you stay interested.”</li>
+                <li>“Find a way to make your subjects more fun, like using videos,
+                    diagrams, or real-life examples.”</li>
+                <li>“Break your homework into small tasks — finishing one small part can give you motivation to do more.”</li>
+                <li>“Set small daily goals for lectures or assignments instead of thinking about everything at once.”</li>
+                <li>“Before exams, focus on revising the main points first — it’s easier and less overwhelming.”</li>
+                <li>“Don’t compare your pace with others — your journey is yours, and small consistent
+                   efforts matter more than pressure.”</li>
+               </ul> 
+
+              <h2 id="career-confusion">4. Career Confusion</h2>
+              <ul class="busy">
+               <li>“I have no idea what career suits me, and it feels confusing every time I think about the future.”</li>
+               <li>“Sometimes I pick subjects just because everyone else is doing it, not because I like them.”</li>
+               <li>“I keep getting advice from friends and family, but it’s not always helpful or accurate for me.”</li>
+               <li>“I feel stressed and lost because there’s no one guiding me about
+                    courses, internships, or job options.”</li>
+               <li>“Without proper counseling, I waste time exploring fields I’m not interested in.”</li>
+               <li>“Sometimes I feel behind compared to others who had proper guidance from the start.”</li>
+              </ul>
+            <h4>Solutions</h4>
+              <ul class="solutions">
+               <li>“Start by exploring your own interests — think about what subjects or activities
+                 genuinely excite you.”</li>
+               <li>“Talk to seniors, teachers, or professionals in fields you’re curious about;
+                 real experiences give the best insights.”</li>
+               <li>“Use online resources, career quizzes, and webinars to understand different courses and career options.”</li>
+               <li>“Make a list of possible career paths and research each one carefully
+                 instead of rushing your decision.”</li>
+              <li>“Try internships or part-time work in areas you’re interested in — it helps you see what really suits you.”</li>
+              <li>“Remember, it’s okay to change your path. What matters most is finding 
+                something that fits your skills and what you enjoy.”</li>
+             </ul>
+
+             <h2 id="family-pressure">5. Family Pressure</h2>
+             <ul class="busy">
+              <li>“I feel like no matter how hard I try, it’s never enough for my family.”</li>
+              <li>“They expect me to get top grades in every exam, and the pressure makes me anxious all the time.”</li>
+              <li>“They won’t let me choose what I really want; they want me to be a doctor
+                  or engineer even though I have no interest in it.”</li>
+              <li>“Even small mistakes feel huge because I know they will be disappointed.”</li>
+              <li>“I constantly compare myself to my siblings or cousins, and it makes me feel like I’m failing.”</li>
+              <li>“Because of their pressure, I get stressed, can’t focus on 
+                   studies properly, and sometimes just want to give up.”</li>
+             </ul>
+          <h4>Solutions</h4>
+             <ul class="solutions">
+              <li>“Try to calmly explain to your family why your interests matter and what career makes you happy.”</li>
+              <li>“Set realistic goals for yourself, and remind them that effort and growth 
+                   are more important than just following a fixed path.”</li>
+              <li>“Look for ways to balance their expectations with your own passion — maybe
+                   start with small steps toward your interest.”</li>
+              <li>“Celebrate small achievements so they see your progress, not just the grades.”</li>
+              <li>“Take time for yourself to relax and clear your mind, it helps handle pressure better.”</li>
+              <li>“Remember, your happiness and growth matter more than being forced into a career you don’t love.”</li>
+            </ul>
+
+             <h2 id="financial-problems">6. Financial Problems</h2>
+             <ul class="busy">
+               <li>“I can’t afford all the books, notes, and study materials I need for my classes.”</li>
+               <li>“Paying tuition fees for college or academy is really stressful and sometimes I have to delay it.”</li>
+               <li>“I feel embarrassed to ask for help even when I really need it.”</li>
+               <li>“Because of money problems, I can’t join extra courses or online classes that could help me.”</li>
+               <li>“Sometimes I have to work part-time to support myself, which leaves me tired and with less time to study.”</li>
+               <li>“I see others getting extra help or resources that I can’t afford, and it makes me feel left behind.”</li>
+             </ul>
+          <h4>Solutions</h4>
+              <ul class="solutions">
+               <li>“Look for free online resources, videos, and PDFs to help with studies instead of expensive books.”</li>
+               <li>“Talk to teachers or mentors — sometimes they can provide extra guidance or material for free.”</li>
+               <li>“Manage your time well if you have a part-time job, so work doesn’t completely affect your studies.”</li>
+               <li>“Check if your college or local community has scholarships or financial aid — every little help counts.”</li>
+               <li>“Study smartly — focus on understanding concepts deeply rather than spending money on everything.”</li>
+               <li>“Remember, financial struggles don’t define your potential; dedication and smart effort can make up a lot.”</li>
+             </ul>
+
+           <h2 id="depression">7. Depression</h2>
+            <ul class="busy">
+             <li>“I spend the whole day in school and college, but when I come back, 
+                 I’m already too tired to even look at my books.”</li>
+             <li>“Tests give me panic — no matter how much I prepare, the moment 
+                  I sit in the exam hall, everything just slips from my mind.”</li>
+             <li>“Assignments keep piling up, and it feels like I’m drowning in deadlines I can’t catch up with.”</li>
+             <li>“When results are about to come, I feel sick inside, like my whole worth depends on those numbers.”</li> 
+             <li>“I see my classmates doing better, and it makes me feel like I’m the only one stuck and failing.”</li>
+             <li>“Every day turns into the same cycle — school, college, academy, homework — and somewhere in between,
+               I’m losing myself.”</li>
+            </ul>
+          <h4>Solutions</h4>
+             <ul class="solutions">
+              <li>“Break your assignments and syllabus into small parts — finishing even one small task will make you feel better.”</li>
+              <li>“Before tests, focus on understanding the main ideas instead of trying to memorize
+                  everything — it will calm your nerves.”</li>
+              <li>“Give yourself short breaks between school, college, and academy work; even 15 minutes can refresh your mind.”</li>
+              <li>“Remember, your grades don’t define your worth — they are just numbers, not the measure of who you are.”</li>
+              <li>“Stop comparing your progress with others — everyone moves at their own pace, and yours is fine.”</li>
+              <li>“Make sure to save at least one hour for yourself each day, whether 
+                 it’s self-study, relaxing, or a hobby — balance helps reduce stress.”</li>
+          </ul>
+       
+           <h2 id="lack-of-sleep">8. Lack of Sleep</h2>
+            <ul class="busy">
+             <li>“I stay up late trying to finish homework and assignments, and by the time I finally sleep, it’s already really late.”</li>
+             <li>“Even when I sleep, I wake up tired and can’t concentrate properly in class or lectures.”</li>
+             <li>“During exams, I sacrifice sleep to study, but it makes me forget things instead of helping me remember.”</li>
+             <li>“Because I don’t get enough rest, I feel stressed and irritable all day.”</li>
+             <li>“Sometimes I skip meals or push myself to study while exhausted, and it makes me feel weak.”</li>
+             <li>“I see my friends sleeping well and wonder why I can’t seem to manage my time like them.”</li>
+            </ul>
+         <h4>Solutions</h4>
+            <ul class="solutions">
+             <li>“Try going to bed at a fixed time every day, even if you need to study in shorter sessions.”</li>
+             <li>“Do the most important work first so you’re not staying up late finishing small tasks.”</li>
+             <li>“A short nap during the day can help recharge your mind if nights are busy.”</li>
+             <li>“Avoid phones or laptops right before bed — it actually helps you fall asleep faster.”</li>
+             <li>“Balance study and rest — a fresh mind remembers better than a tired one.”</li>
+             <li>“Remember, sleep isn’t wasted time; it’s part of learning and staying healthy.”</li>
+            </ul>
+
+          <h2 id="low-confidence">9. Low Confidence</h2>
+            <ul class="busy">
+             <li>“I feel too shy to ask questions in class, even when I don’t understand something.”</li>
+             <li>“I stay quiet in discussions or group activities because I’m scared of being judged.”</li>
+             <li>“I avoid participating in co-curricular activities because I feel I won’t do well.”</li>
+             <li>“Seeing others confident and active makes me feel insecure about myself.”</li>
+             <li>“Sometimes I compare myself with classmates and feel like I’m not good enough.”</li>
+             <li>“Low confidence makes me hold back my ideas, and I miss chances to learn or shine.”</li>
+            </ul>
+         <h4>Solutions</h4>
+            <ul class="solutions">
+             <li>“Start by asking small questions to teachers or peers; even one question builds confidence.”</li>
+             <li>“Try participating in low-pressure activities first, then gradually move to bigger ones.”</li>
+             <li>“Focus on your own growth instead of comparing with others; everyone has their own pace.”</li>
+             <li>“Practice speaking in front of a mirror or with close friends to get comfortable sharing your thoughts.”</li>
+             <li>“Celebrate small successes, like answering one question or completing a task, to boost self-confidence.”</li>
+             <li>“Remember, it’s okay to make mistakes — that’s how learning and confidence grow.”</li>
+           </ul>
+
+        <h2 id="health-issues">10. Health Issues</h2>
+           <ul class="busy">
+            <li>“I often feel tired and weak because I skip meals or eat irregularly due to my busy schedule.”</li>
+            <li>“I stay up late finishing assignments or studying for exams, and it makes it hard to focus during the day.”</li>
+            <li>“Sitting for long hours in class or at my desk makes my back ache and strains my eyes.”</li>
+            <li>“Stress and anxiety give me frequent headaches or upset my stomach.”</li>
+            <li>“I don’t get enough exercise, and I feel low on energy and unhealthy.”</li>
+            <li>“With such a hectic routine, I barely have time to care for my mental or physical health.”</li>
+          </ul>
+        <h4>Solutions</h4>
+          <ul class="solutions">
+           <li>“Try to eat regular meals, even if they’re small — your body needs fuel to keep going.”</li>
+           <li>“Stick to a sleep routine as much as possible; a rested mind works much better.”</li>
+           <li>“Take short breaks and stretch when sitting for long hours; your body will thank you.”</li>
+           <li>“Use simple relaxation exercises or deep breathing to ease stress and headaches.”</li>
+           <li>“Include some movement in your day, even a short walk — it boosts energy and mood.”</li>
+           <li>“Remember, no assignment or exam is worth harming your health. Take care of yourself first.”</li>
+          </ul>
+
+          <h2 id="11. distractions">11. Distractions</h2>
+         <ul class="busy">
+          <li>“I get distracted by my phone or social media while studying.”</li>
+          <li>“Small noises or chatting with friends break my focus.”</li>
+          <li>“I start one task but end up doing something else entirely.”</li>
+          <li>“Short breaks turn into hours of scrolling online.”</li>
+          <li>“Even when I want to focus, other thoughts keep pulling me away.”</li>
+          <li>“Distractions pile up work and make me feel behind.”</li>
+        </ul>
+        <h4>Solutions</h4>
+       <ul class="solutions">
+         <li>“Keep your phone in another room or on silent while studying.”</li>
+         <li>“Find a quiet spot where nobody disturbs you.”</li>
+         <li>“Finish one task at a time; ticking things off feels good.”</li>
+         <li>“Take short breaks, but don’t fall into scrolling videos for hours.”</li>
+         <li>“Use a timer: 25–30 minutes focus, then a small break.”</li>
+         <li>“Remember why you’re studying — thinking about the goal helps ignore distractions.”</li>
+      </ul>
+
+  <script>
+ 
+  document.querySelectorAll('.ct2 ul li').forEach(item => {
+    item.addEventListener('click', () => {
+      const section = item.textContent
+                          .replace(/^\d+\.\s*/, '')  
+                          .toLowerCase()
+                          .replace(/ /g, '-');       
+      const target = document.getElementById(section);
+      if(target){
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+</script>
+   
+</body>
+</html>
+
+
+
